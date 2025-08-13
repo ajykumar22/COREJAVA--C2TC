@@ -2,7 +2,7 @@ package com.tns.Exception;
 
 public class ArithmeticExceptionDemo
 {
-	public static void main(String args[])
+	public static void main(String args[]
 	{
         try
         {
@@ -16,3 +16,4 @@ public class ArithmeticExceptionDemo
         }
     }
 }
+
